@@ -4,3 +4,4 @@
 - 2026-12-22: practice session
 - 2026-12-23: practice session 1
 - 2026-12-23: practice session 2
+- 2026-12-24: practice session
